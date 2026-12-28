@@ -9,10 +9,9 @@ series: "Engineering Intelligence"
 episode: 1
 editorial_status: shelved
 youtube_url: null
-source_code_url: null
+source_code_url: "https://github.com/MickPunungwe3000/engineering-intelligence"
 publication_blockers:
   - "Episode 01 YouTube video must be published and its URL verified."
-  - "Source-code repository must be published and its URL verified."
   - "Author must approve final article and publication."
 description: "Why I am starting Engineering Intelligence, and a small experiment in how software can handle requests from an AI model."
 title: "Exploring AI as a Software Engineer"
@@ -112,6 +111,6 @@ If that sounds interesting to you, you're welcome to follow along.
 
 **Episode 01:** [REPLACE WITH VERIFIED YOUTUBE URL]
 
-**Source code:** [REPLACE WITH VERIFIED GITHUB URL]
+**Source code:** [Engineering Intelligence on GitHub](https://github.com/MickPunungwe3000/engineering-intelligence)
 
 **Next:** The mathematics behind machine learning.

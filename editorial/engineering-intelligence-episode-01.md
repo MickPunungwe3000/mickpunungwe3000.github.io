@@ -4,14 +4,14 @@ Article: _posts/2026-12-28-exploring-ai-as-a-software-engineer.md
 Title: Exploring AI as a Software Engineer
 Status: Shelved in _posts at the author's request, with published: false. The filename uses the holding date 28 December 2026; final publication still requires separate approval and a date review.
 
-The article body is preserved from the author-supplied file. Its embedded link placeholders are content to resolve, not permission to publish. The article was initially shelved in _drafts and has now been moved to _posts with published: false under the author's explicit instruction. The holding filename does not establish publication approval.
+The article prose is preserved from the author-supplied file; its source-code placeholder was replaced with the repository link at the author's request. Its embedded link placeholders are content to resolve, not permission to publish. The article was initially shelved in _drafts and has now been moved to _posts with published: false under the author's explicit instruction. The holding filename does not establish publication approval.
 
 ## Release checklist
 
 - Receive the published Episode 01 YouTube URL, verify it resolves to the intended video, and replace [REPLACE WITH VERIFIED YOUTUBE URL].
-- Receive the published source-code repository URL, verify public access and intended repository, and replace [REPLACE WITH VERIFIED GITHUB URL].
+- Completed: the author requested the source link. https://github.com/MickPunungwe3000/engineering-intelligence returned HTTP 200 and is now linked in the article and source_code_url frontmatter.
 - Check the released code and unit tests against the snippets, fictional readings, validation behaviour and claims in the article. The supplied source ZIP was reviewed and its ten unit tests and four-request demo passed locally before repository creation. Recheck against the final public source revision when approving publication.
-- Update youtube_url and source_code_url in frontmatter after verification. Confirm the article's introductory experience statement is current at publication.
+- source_code_url is populated. Update youtube_url in frontmatter after verifying the final video link. Confirm the article's introductory experience statement is current at publication.
 - Complete author/final editorial review. Do not infer publication approval from receiving either URL.
 - Obtain explicit approval of the final article, publication date and publication. Then update the holding filename/date if necessary, set published: true, and remove resolved hold metadata. Do not publish automatically when links are supplied.
 - Run source/build/generated-site checks and verify links, metadata, feed/sitemap and rendering. Request commit/push approval before deploying.
@@ -28,4 +28,4 @@ At the author's request, the ZIP's exact eight-file structure was placed in a se
 - Initial source commit: 1dd55c7 (exact archive content; no inferred licence or additional episodes added).
 - Local verification: all ten supplied unit tests passed; the demo returned two successful reads and two rejected requests.
 
-The article's YouTube and source-code placeholders remain unchanged for the author's final links. Creating the public source repository is not approval to publish the article. Keep published: false until the links and final publication are explicitly approved.
+The article's source-code link is now populated at the author's request. The YouTube placeholder remains. Keep published: false until the author supplies the YouTube link and explicitly approves publication; adding the GitHub link is not publication approval.
