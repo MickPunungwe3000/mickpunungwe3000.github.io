@@ -5,17 +5,17 @@ author_profile: true
 read_time: true
 share: true
 related: true
-series: "Engineering Intelligence"
+series: Engineering Intelligence
 episode: 1
 editorial_status: shelved
-youtube_url: null
+youtube_url: ""
 source_code_url: "https://github.com/MickPunungwe3000/engineering-intelligence"
 publication_blockers:
-  - "Episode 01 YouTube video must be published and its URL verified."
-  - "Author must approve final article and publication."
-description: "Why I am starting Engineering Intelligence, and a small experiment in how software can handle requests from an AI model."
-title: "Exploring AI as a Software Engineer"
-excerpt: "Why I am starting Engineering Intelligence, and a small experiment in how software can handle requests from an AI model."
+  - Episode 01 YouTube video must be published and its URL verified.
+  - Author must approve final article and publication.
+description: "What changes when software systems begin making probabilistic decisions? The first milestone in building an Enterprise Agentic Intelligence Platform." 
+title: "Where AI Fits in a Software System"
+excerpt: "What changes when software systems begin making probabilistic decisions? The first milestone in building an Enterprise Agentic Intelligence Platform."
 categories:
   - Architecture
 tags:
@@ -25,15 +25,15 @@ tags:
   - Engineering Intelligence
 ---
 
-I'm approaching nine years in engineering. I started in electronic engineering, working with embedded and industrial systems, and my career has gradually taken me into commercial products and enterprise software.
+With close to a decade of engineering experience across industrial systems, digital platforms and enterprise banking, I've begun exploring a fundamental engineering question:
 
-Over the past year I've found myself thinking more about artificial intelligence. Not just about how it helps me write software, but about what happens when a model becomes a component of the software itself.
+**What changes when the systems we build begin making probabilistic decisions?**
 
-In September 2025, I wrote about [how I was using AI responsibly in my day-to-day engineering work](/architecture/AI-10X/). That article was largely about using AI as a development tool. I'm now interested in the other side of that relationship.
+In September 2025, I wrote about [how I was using AI responsibly in my day-to-day engineering work](/architecture/AI-10X/). That article was largely about using AI as a development tool. I'm now interested in the other side of that relationship: what happens when a model becomes a component of the software itself?
 
-When I'm working with a database, a messaging system or an external service, I want to understand how it behaves, what its limitations are, and how it fits into the larger architecture. I see no reason to take a different approach to AI.
+I'm starting a series called **Engineering Intelligence** to investigate that question through mathematics, implementation, architecture and experimentation. The goal is to build an **Enterprise Agentic Intelligence Platform** incrementally, with each milestone informed by practical experiments.
 
-I'm therefore starting a series called **Engineering Intelligence**, primarily to deepen my own understanding of AI engineering, and to share what I learn as I go.
+The platform will start with a modular application and grow only when an experiment justifies the additional complexity. Its initial use case is synthetic enterprise operations: a user investigates equipment alerts, retrieves relevant documentation, and receives a recommendation grounded in the available data. Model-driven interpretation will be separated from deterministic business logic, tool permissions and approval requirements. The eventual workflow can propose a simulated maintenance ticket for human approval. Future components are goals, not completed features.
 
 ## Using AI and building with AI
 
@@ -103,14 +103,16 @@ The source includes unit tests for both the successful requests and the rejected
 
 This small program illustrates a point I expect to revisit as the series develops: the skills we already use as software engineers remain relevant when a system incorporates AI. The interfaces, validation and business rules do not disappear.
 
-Before integrating models, I also want to understand how they learn and how their behaviour can be evaluated. I'll work through the mathematics, machine learning and neural networks, language models, retrieval and agents, with practical implementations along the way. Eventually I want to return to the physical world and explore what these techniques mean for sensing, computer vision and embedded systems.
+Before integrating models, I also want to understand how they learn and how their behaviour can be evaluated. I'll work through mathematics, machine learning and neural networks, language models, retrieval and agents, with practical implementations that inform the evolving platform. Eventually I want to return to the physical world and explore what these techniques mean for sensing, computer vision and embedded systems.
 
 I'm not approaching this as someone who has already figured it all out. I am approaching it as an engineer interested in understanding another area of engineering properly.
 
 If that sounds interesting to you, you're welcome to follow along.
 
-**Episode 01:** [REPLACE WITH VERIFIED YOUTUBE URL]
+<!-- Episode 01 video link to be added after publication and verification. -->
 
 **Source code:** [Engineering Intelligence on GitHub](https://github.com/MickPunungwe3000/engineering-intelligence)
 
 **Next:** The mathematics behind machine learning.
+
+**Series roadmap:** [EAIP milestones](https://github.com/MickPunungwe3000/engineering-intelligence/blob/main/docs/CAPSTONE_ROADMAP.md).

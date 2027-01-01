@@ -1,14 +1,14 @@
 # Engineering Intelligence — Episode 01 publication hold
 
 Article: _posts/2026-12-28-exploring-ai-as-a-software-engineer.md
-Title: Exploring AI as a Software Engineer
+Title: Where AI Fits in a Software System
 Status: Shelved in _posts at the author's request, with published: false. The filename uses the holding date 28 December 2026; final publication still requires separate approval and a date review.
 
-The article prose is preserved from the author-supplied file; its source-code placeholder was replaced with the repository link at the author's request. Its embedded link placeholders are content to resolve, not permission to publish. The article was initially shelved in _drafts and has now been moved to _posts with published: false under the author's explicit instruction. The holding filename does not establish publication approval.
+The original article was prepared from the author-supplied file. On 1 January 2027, the author requested a stronger opening and a capstone-driven Engineering Intelligence series. The held draft now describes the Enterprise Agentic Intelligence Platform (EAIP), with Episode 01 as its deterministic tool boundary. The source-code and roadmap links are populated; the video link is still required. The article was initially shelved in _drafts and has now been moved to _posts with published: false under the author's explicit instruction. The holding filename does not establish publication approval.
 
 ## Release checklist
 
-- Receive the published Episode 01 YouTube URL, verify it resolves to the intended video, and replace [REPLACE WITH VERIFIED YOUTUBE URL].
+- Receive the published Episode 01 YouTube URL, verify it resolves to the intended video, and replace the held video-link comment with the verified link.
 - Completed: the author requested the source link. https://github.com/MickPunungwe3000/engineering-intelligence returned HTTP 200 and is now linked in the article and source_code_url frontmatter.
 - Check the released code and unit tests against the snippets, fictional readings, validation behaviour and claims in the article. The supplied source ZIP was reviewed and its ten unit tests and four-request demo passed locally before repository creation. Recheck against the final public source revision when approving publication.
 - source_code_url is populated. Update youtube_url in frontmatter after verifying the final video link. Confirm the article's introductory experience statement is current at publication.
@@ -26,6 +26,8 @@ At the author's request, the ZIP's exact eight-file structure was placed in a se
 - Repository: https://github.com/MickPunungwe3000/engineering-intelligence
 - Episode 01: https://github.com/MickPunungwe3000/engineering-intelligence/tree/main/episodes/01-tool-execution
 - Initial source commit: 1dd55c7 (exact archive content; no inferred licence or additional episodes added).
+- Capstone roadmap: https://github.com/MickPunungwe3000/engineering-intelligence/blob/main/docs/CAPSTONE_ROADMAP.md
+- Updated documentation commits: aad18bb (roadmap), f582ebf (target diagram), eb1392f (repository README), a2472e7 (episode README). Existing Python implementation remains unchanged.
 - Local verification: all ten supplied unit tests passed; the demo returned two successful reads and two rejected requests.
 
-The article's source-code link is now populated at the author's request. The YouTube placeholder remains. Keep published: false until the author supplies the YouTube link and explicitly approves publication; adding the GitHub link is not publication approval.
+The article's source-code and capstone roadmap links are populated. The YouTube URL remains unset. Keep published: false until the author supplies the YouTube link and explicitly approves publication; adding the GitHub link is not publication approval.
